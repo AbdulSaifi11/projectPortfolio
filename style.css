@@ -1,0 +1,21 @@
+.content{
+    background-color: azure;
+}
+.content h1{
+    color: burlywood;
+    margin-top: 20px;
+}
+.content p{
+    color: brown;
+     animation: typing 3s steps(128) forwards, blink 1.2s;
+}
+@keyframes typing {
+  0% { width: 0; }
+  100% { width: 130ch; border-color:orange }
+}
+footer{
+    height: 12vh;
+}
+.nav-item:hover{
+    color: blanchedalmond;
+}
